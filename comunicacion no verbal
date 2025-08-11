@@ -1,0 +1,146 @@
+<!--
+Guardar este archivo como: index.html
+Abrir en cualquier navegador (doble clic o arrastrar al navegador).
+--><!doctype html>
+
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comunicación No Verbal — Sitio Informativo</title>
+  <style>
+    :root{--bg:#f7f8fb;--card:#ffffff;--accent:#0b5cff;--text:#111827}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:var(--bg); color:var(--text); line-height:1.6}
+    header{background:linear-gradient(90deg,#ffffff 0%, #eef4ff 100%); padding:28px 18px; border-bottom:1px solid #e6eefb}
+    .container{max-width:900px; margin:0 auto; padding:22px}
+    h1{margin:0 0 6px; font-size:28px}
+    p.lead{margin:6px 0 0; color:#334155}
+    nav{display:flex; gap:8px; margin-top:14px; flex-wrap:wrap}
+    nav a{background:transparent; padding:8px 12px; text-decoration:none; border-radius:10px; color:var(--accent); font-weight:600}
+    section.card{background:var(--card); padding:18px; margin:18px 0; border-radius:12px; box-shadow:0 6px 18px rgba(10,20,50,0.04)}
+    h2{margin-top:0}
+    ul{padding-left:1.1rem}
+    .examples{display:grid; gap:12px}
+    .example{padding:12px; border-left:4px solid #e6eefb; background:#fbfdff; border-radius:8px}
+    footer{padding:18px; text-align:center; color:#475569; font-size:14px}
+    .refs a{display:block; word-wrap:break-word}
+    @media(min-width:720px){.examples{grid-template-columns:repeat(2,1fr)}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Comunicación No Verbal</h1>
+      <p class="lead">Guía práctica: qué es, elementos principales, cómo interpretarla, ejemplos y conclusión.</p>
+      <nav aria-label="Navegación del sitio">
+        <a href="#que-es">¿Qué es?</a>
+        <a href="#introduccion">Introducción</a>
+        <a href="#elementos">Principales elementos</a>
+        <a href="#interpretacion">Cómo interpretar</a>
+        <a href="#ejemplos">Ejemplos prácticos</a>
+        <a href="#conclusion">Conclusión</a>
+        <a href="#referencias">Referencias</a>
+      </nav>
+    </div>
+  </header>  <main class="container"><section id="que-es" class="card">
+  <h2>¿Qué es la comunicación no verbal?</h2>
+  <p>La comunicación no verbal engloba todos los mensajes y señales que transmitimos sin usar palabras. Incluye postura, gestos, expresiones faciales, contacto visual, proxemia (distancia interpersonal), paralenguaje (tono, ritmo y volumen de la voz), apariencia y artefactos (ropa, accesorios) y los movimientos corporales. Complementa, contradice o sustituye la comunicación verbal.</p>
+</section>
+
+<section id="introduccion" class="card">
+  <h2>Introducción</h2>
+  <p>Desde la primera impresión hasta la negociación profesional, la comunicación no verbal influye en cómo se reciben nuestros mensajes. Aunque a menudo no somos conscientes de ella, estas señales afectan la confianza, la percepción de competencia y la empatía. Aprender a identificar y utilizar la comunicación no verbal permite mejorar las relaciones personales y laborales.</p>
+</section>
+
+<section id="elementos" class="card">
+  <h2>Principales elementos</h2>
+  <ul>
+    <li><strong>Expresiones faciales:</strong> emociones básicas (alegría, tristeza, sorpresa, ira, miedo, asco) y microexpresiones.</li>
+    <li><strong>Gestos:</strong> movimientos de manos y brazos para enfatizar o ilustrar información.</li>
+    <li><strong>Postura:</strong> posición del cuerpo que denota apertura, cierre, seguridad o inseguridad.</li>
+    <li><strong>Contacto visual:</strong> indica atención, interés, honestidad o, en exceso, intimidación.</li>
+    <li><strong>Paralenguaje:</strong> características de la voz: ritmo, entonación, volumen y pausas.</li>
+    <li><strong>Proxemia:</strong> distancia entre personas y su significado cultural y situacional.</li>
+    <li><strong>Apariencia y artefactos:</strong> ropa, peinado y objetos que comunican identidad y estatus.</li>
+  </ul>
+</section>
+
+<section id="interpretacion" class="card">
+  <h2>¿Cómo se puede interpretar?</h2>
+  <p>Interpretar la comunicación no verbal requiere contexto. No existe una única señal universal con significado fijo; hay que considerar:</p>
+  <ul>
+    <li><strong>Contexto situacional:</strong> una sonrisa en una fiesta no equivale a una sonrisa en una reunión de trabajo tensa.</li>
+    <li><strong>Congruencia:</strong> si lo verbal y lo no verbal coinciden, el mensaje es más creíble. Si contradicen, normalmente creeremos lo no verbal.</li>
+    <li><strong>Patrones:</strong> una señal aislada puede ser accidental; busca repeticiones o combinaciones (ej. cruzar brazos + mirada evasiva).</li>
+    <li><strong>Diferencias culturales:</strong> contacto visual, espacio personal y gestos varían según la cultura.</li>
+  </ul>
+  <p>Para interpretar correctamente: observa, compara con el contexto, busca consistencia y evita conclusiones rápidas.</p>
+</section>
+
+<section id="ejemplos" class="card">
+  <h2>Ejemplos prácticos</h2>
+  <div class="examples">
+    <div class="example">
+      <strong>Entrevista de trabajo:</strong>
+      <p>Postura erguida, manos visibles y saludo con apretón de manos firme transmiten confianza. Hablar en voz clara y mantener contacto visual moderado proyecta seguridad.</p>
+    </div>
+
+    <div class="example">
+      <strong>Reunión en equipo:</strong>
+      <p>Asentir con la cabeza mientras alguien habla indica escucha activa. Evitar mirar el teléfono muestra respeto y atención.</p>
+    </div>
+
+    <div class="example">
+      <strong>Negociación:</strong>
+      <p>Mostrar palmas ligeramente abiertas puede transmitir transparencia. Pausas y tono calmado sirven para controlar la emocionalidad y ganar tiempo para pensar.</p>
+    </div>
+
+    <div class="example">
+      <strong>Presentación pública:</strong>
+      <p>Movimientos de manos controlados y desplazamiento medido por el escenario mantienen la atención. Variar el paralenguaje (subir o bajar la voz) enfatiza puntos clave.</p>
+    </div>
+
+    <div class="example">
+      <strong>Encuentro personal:</strong>
+      <p>Acercarse ligeramente y mantener contacto visual suave muestra interés romántico; retroceder o cruzar brazos puede indicar desinterés o incomodidad.</p>
+    </div>
+
+    <div class="example">
+      <strong>Atención al cliente:</strong>
+      <p>Sonreír genuinamente y tener una postura abierta genera confianza; un tono de voz empático desactiva frustración en clientes molestos.</p>
+    </div>
+
+    <div class="example">
+      <strong>Señales de mentira (no concluyentes):</strong>
+      <p>Incongruencia entre lo que se dice y expresiones faciales, pausas largas antes de responder o tocarse la cara pueden ser indicadores, pero no pruebas definitivas.</p>
+    </div>
+
+    <div class="example">
+      <strong>Comunicación en línea (video llamada):</strong>
+      <p>Mirar a la cámara simula contacto visual; ajustar la iluminación para que se vea bien el rostro mejora la percepción profesional.</p>
+    </div>
+  </div>
+</section>
+
+<section id="conclusion" class="card">
+  <h2>Conclusión</h2>
+  <p>La comunicación no verbal es una parte esencial del intercambio humano. Aprender a observarla, comprender sus matices y usarla de forma consciente mejora la claridad, la conexión y la efectividad en cualquier interacción. Hacer interpretaciones informadas (y no juicios apresurados) y adaptar la propia conducta según el contexto son habilidades clave.</p>
+</section>
+
+<section id="referencias" class="card">
+  <h2>Referencias bibliográficas</h2>
+  <p class="refs">A continuación se muestran los enlaces que solicitaste como referencias. Se incluyen tal cual para que los incorpores o cites en tu trabajo:</p>
+  <a href="https://vt.tiktok.com/ZSStLYU4x/" target="_blank" rel="noopener">https://vt.tiktok.com/ZSStLYU4x/</a>
+  <a href="https://vt.tiktok.com/ZSStLJA4A/" target="_blank" rel="noopener">https://vt.tiktok.com/ZSStLJA4A/</a>
+  <a href="https://vt.tiktok.com/ZSStLxN9s/" target="_blank" rel="noopener">https://vt.tiktok.com/ZSStLxN9s/</a>
+  <a href="https://youtu.be/M4wm910gsQs?si=kny1yzlIMJvmDZV1" target="_blank" rel="noopener">https://youtu.be/M4wm910gsQs?si=kny1yzlIMJvmDZV1</a>
+  <a href="https://youtu.be/beb3rU12lno?si=3GTt2ZCe3mZYrkbg" target="_blank" rel="noopener">https://youtu.be/beb3rU12lno?si=3GTt2ZCe3mZYrkbg</a>
+</section>
+
+  </main>  <footer>
+    <div class="container">
+      <small>Creado por ChatGPT — Sitio de ejemplo sobre comunicación no verbal. Guarda este archivo como <code>index.html</code> y ábrelo en cualquier navegador para ver el sitio.</small>
+    </div>
+  </footer></body>
+</html>
